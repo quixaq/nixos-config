@@ -551,11 +551,11 @@
         "nixpkgs": "nixpkgs_8"
       },
       "locked": {
-        "lastModified": 1791381460,
-        "narHash": "sha256-AsL8MQ+jVB24jm+tzl5owmETNqJCpDA0qoKC27V8mXw=",
+        "lastModified": 1794496902,
+        "narHash": "sha256-hWQjCd7Nveohl0PMMITTy9/0BDERX+zcr4/Fx8/uAVU=",
         "ref": "refs/heads/main",
-        "rev": "662129e6481b28f451774a59d4642743657380a8",
-        "revCount": 70,
+        "rev": "464d85085ac4af1100832b55fe3a6b637bc5a925",
+        "revCount": 81,
         "type": "git",
         "url": "https://codeberg.org/quixaq/trivalent-nix"
       },
