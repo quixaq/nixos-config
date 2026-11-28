@@ -135,6 +135,10 @@ in
     package-version-server
     vscode-json-languageserver
     yaml-language-server
+    llvmPackages.clang-tools
+    bash-language-server
+    ruff
+    basedpyright
 
     # Themes
     rose-pine-hyprcursor
