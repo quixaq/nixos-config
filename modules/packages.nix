@@ -287,7 +287,7 @@ in
     flake = "/home/quixaq/NixOS";
     clean = {
       enable = true;
-      extraArgs = "--keep-since 14d --keep 10";
+      extraArgs = "--keep-since 14d --keep 15";
       dates = "daily";
     };
   };
