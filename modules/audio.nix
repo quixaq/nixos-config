@@ -23,7 +23,7 @@
           96000
         ];
         "default.clock.quantum" = 2048;
-        "default.clock.min-quantum" = 2048;
+        "default.clock.min-quantum" = 128;
         "default.clock.max-quantum" = 4096;
         "default.thread.prio" = 80;
       };
