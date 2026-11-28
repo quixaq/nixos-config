@@ -10,6 +10,16 @@
     CPUAffinity = "1-7";
   };
 
+  # Printer
+  services.printing = {
+    enable = true;
+  };
+  services.avahi = {
+    enable = true;
+    nssmdns4 = true;
+    openFirewall = true;
+  };
+
   # Docker
   virtualisation.docker = {
     enable = false;
