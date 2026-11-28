@@ -166,6 +166,7 @@ in
     gleam
     beam28Packages.erlang
     cargo
+    cargo-clone
     xdg-dbus-proxy
     xdg-desktop-portal
     xdg-desktop-portal-gtk
