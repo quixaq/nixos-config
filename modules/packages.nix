@@ -188,6 +188,7 @@ in
 
     # Audio Plugins
     surge-xt
+    sfizz-ui
 
     # Games
     prismlauncher
