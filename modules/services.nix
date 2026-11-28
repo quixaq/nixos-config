@@ -202,6 +202,12 @@
             format = "48000:24:2";
             max_clients = "0";
           }
+          {
+            type = "fifo";
+            name = "fifo";
+            path = "/tmp/mpd.fifo";
+            format = "44100:16:2";
+          }
         ];
       };
     };
