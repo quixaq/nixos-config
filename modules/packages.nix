@@ -207,6 +207,7 @@ in
       "io.github.Soundux"
       "org.musicbrainz.Picard"
       "com.usebottles.bottles"
+      "dev.ters.LocalTranslate"
     ];
   };
   # ANCHOR xdg
