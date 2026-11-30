@@ -186,6 +186,7 @@ in
     mpdris2-rs
     pesde
     rmpc
+    scope-tui
 
     # Audio Plugins
     surge-xt
