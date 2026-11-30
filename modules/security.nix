@@ -1,5 +1,6 @@
 {
   inputs,
+  lib,
   pkgs,
   ...
 }:
@@ -13,6 +14,7 @@
       owner = "root";
       group = "root";
     };
+    wrappers.su.setuid = lib.mkForce false;
     pam.services.login.enableGnomeKeyring = true;
     pam.services.greetd.enableGnomeKeyring = true;
     protectKernelImage = true;
