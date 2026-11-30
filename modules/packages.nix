@@ -119,6 +119,7 @@ in
     sweethome3d.application
     dms-shell
     josm
+    evince
 
     # IDEs
     godot
