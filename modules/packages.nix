@@ -185,6 +185,7 @@ in
     quickshell
     mpdris2-rs
     pesde
+    rmpc
 
     # Audio Plugins
     surge-xt
