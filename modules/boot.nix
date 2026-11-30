@@ -178,26 +178,28 @@
     (
       final: prev:
       let
+
         reflex = pkgs.fetchpatch {
           name = "reflex-governor.patch";
-          url = "https://raw.githubusercontent.com/firelzrd/reflex/refs/heads/main/patches/0001-linux7.1-reflex-v0.3.2.patch";
-          sha256 = "sha256-5lXzVn5NE5vxBOYjvDM4TgPCfq0zIUIxf39L7zfgpzw=";
+          url = "https://raw.githubusercontent.com/firelzrd/reflex/refs/heads/main/patches/0001-linux7.3-rc1-reflex-v0.4.0.patch";
+          sha256 = "sha256-NN/XceT+bxtUzg5YVWjl4okXXKrMjMiuyWbjx1FHlGA=";
         };
         nap = pkgs.fetchpatch {
           name = "nap.patch";
-          url = "https://raw.githubusercontent.com/firelzrd/nap/refs/heads/main/patches/stable/0001-6.18.3-nap-v0.5.0.patch";
-          sha256 = "sha256-A8QNSB2UyCnKeJGxao2iomJk251/if/4SxD8BNQcEGg=";
+          url = "https://raw.githubusercontent.com/firelzrd/nap/refs/heads/main/patches/stable/0001-6.12-nap-v0.6.5.patch";
+          sha256 = "sha256-IA97xQkpv8VGt3pixJn5ljOHSku/vaSqVIqpmUTvWWY=";
         };
         adios = pkgs.fetchpatch {
           name = "adios.patch";
-          url = "https://github.com/firelzrd/adios/raw/refs/heads/main/patches/stable/0001-linux6.19.3-ADIOS-3.2.0.patch";
-          sha256 = "sha256-UNx97J4UfcDSO6g1JRwGOQa1Zen147WEfgPwASf2c1M=";
+          url = "https://github.com/firelzrd/adios/raw/refs/heads/main/patches/stable/0001-linux7.3-rc1-ADIOS-3.3.0r3.patch";
+          sha256 = "sha256-+EE1Srpj3/iOsy91EVPaj7UFOwXiP8vKXqIjpTsb9F8=";
         };
         adios_default = pkgs.fetchpatch {
           name = "adios-default.patch";
           url = "https://raw.githubusercontent.com/firelzrd/adios/refs/heads/main/patches/0002-Make-ADIOS-the-Default-I-O-scheduler.patch";
           sha256 = "sha256-6GYtxKtTEGJ4gvdHH1lk50r49/8RxR4i7SggA8Gr85o=";
         };
+
         override = pkgs.linux_xanmod_latest.override (old: {
           stdenv = pkgs.clangStdenv;
           buildLLVM = true;
@@ -465,7 +467,7 @@
                 MITIGATION_SPECTRE_V2 = yes;
                 MITIGATION_TSA = yes;
                 MITIGATION_VMSCAPE = yes;
-                MODULE_SIG = lib.mkForce yes;
+                MODULE_SIG = yes;
                 MPTCP = lib.mkForce no;
                 MPTCP_IPV6 = lib.mkForce (freeform null);
                 MT7921E = module;
@@ -586,6 +588,7 @@
                 TRANSPARENT_HUGEPAGE_MADVISE = lib.mkForce (freeform null);
                 TRUSTED_KEYS = yes;
                 UDF_FS = lib.mkForce no;
+                UPROBE_EVENTS = lib.mkForce (freeform null);
                 VFAT_FS = yes;
                 WATCHDOG_CORE = yes;
                 WERROR = lib.mkForce yes;
@@ -596,6 +599,7 @@
                 X86_MSR = no;
                 X86_POSTED_MSI = yes;
                 X86_VSYSCALL_EMULATION = no;
+                XEN_PVHVM = lib.mkForce (freeform null);
                 XEN_SAVE_RESTORE = lib.mkForce (freeform null);
                 XFS_ONLINE_SCRUB_STATS = no;
                 XOR_BLOCKS = yes;

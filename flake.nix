@@ -99,7 +99,9 @@
                       "rustfmt"
                       "rust-src"
                     ];
-                    targets = [ "wasm32-wasip2" ];
+                    targets = [
+                      "wasm32-wasip2"
+                    ];
                   }
                 ))
               ];

@@ -12,7 +12,6 @@
     alsa.enable = true;
     alsa.support32Bit = true;
     pulse.enable = true;
-    jack.enable = true;
     extraConfig.pipewire."92-no-stutter" = {
       "context.properties" = {
         "default.clock.rate" = 96000;

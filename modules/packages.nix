@@ -80,6 +80,7 @@ in
     google-lighthouse
     yabridgectl
     webdav
+    pipewire.jack
 
     # GNU coreutils replacements
     htop
@@ -116,8 +117,8 @@ in
     kdePackages.kdenlive
     calibre
     reaper
-    sweethome3d.application
-    dms-shell
+    sweethome3d
+    dux-shell
     open-webui
     josm
     evince
@@ -256,8 +257,8 @@ in
   # hint Electron apps to use Wayland:
   environment.sessionVariables.NIXOS_OZONE_WL = "1";
 
-  # DMS
-  programs.dms-shell = {
+  # Dux
+  programs.dux-shell = {
     enable = true;
 
     systemd = {

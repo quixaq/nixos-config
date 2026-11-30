@@ -80,6 +80,7 @@
     AmbientCapabilities = [ "CAP_IPC_LOCK" ];
   };
   systemd.services.mpd.environment = {
+    PIPEWIRE_QUANTUM = "2048/48000";
     XDG_RUNTIME_DIR = "/run/user/1000";
   };
 
@@ -104,15 +105,15 @@
     dbus.enable = true;
     logrotate.enable = true;
     journald = {
-      storage = "volatile";
       upload.enable = false;
-      extraConfig = ''
-        SystemMaxUse=500M
-        SystemMaxFileSize=50M
-      '';
+      settings.Journal = {
+        Storage = "volatile";
+        SystemMaxUse = "500M";
+        SystemMaxFileSize = "50M";
+      };
     };
     jitterentropy-rngd.enable = (!config.boot.isContainer);
-    displayManager.dms-greeter = {
+    displayManager.dux-greeter = {
       enable = true;
       compositor.name = "hyprland";
     };
