@@ -118,6 +118,7 @@ in
     reaper
     sweethome3d.application
     dms-shell
+    open-webui
     josm
     evince
 
@@ -394,5 +395,6 @@ in
       "osu-lazer-bin"
       "reaper"
       "lsfg-vk"
+      "open-webui"
     ];
 }
