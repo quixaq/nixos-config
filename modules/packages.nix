@@ -118,6 +118,7 @@ in
     reaper
     sweethome3d.application
     dms-shell
+    josm
 
     # IDEs
     godot
